@@ -23,10 +23,17 @@ A Promise of the document dropped if it _(a)_ can be found and _(b)_ matches the
 ```typescript
 import { getDroppedDocument } from '@revolutionarygamesco/common-foundryvtt'
 
-// Inside an ApplicationV2 drop handler
-async _onDrop (event: DragEvent) {
-  const character = await getDroppedDocument(event, 'Actor', 'character')
-  if (!character) return
-  await this.character = character
+export class MyApplication extends foundry.applications.HandlebarsApplicationMixin<
+  foundry.applications.ApplicationV2
+> {
+  character: foundry.document.Actor
+
+  // Lots of other stuff to get this set up...
+
+  async _onDrop (event: DragEvent) {
+    const character = await getDroppedDocument<foundry.document.Actor>(event, 'Actor', 'character')
+    if (!character) return
+    await this.character = character
+  }
 }
 ```
