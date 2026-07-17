@@ -17,16 +17,16 @@ describe('mockRoll', () => {
     vi.unstubAllGlobals()
   })
 
-  it('mocks the Roll class', () => {
+  it('mocks the Roll class', async () => {
     mockRoll(1)
-    const r = new foundry.dice.Roll()
-    r.evaluate()
+    const r = new foundry.dice.Roll('1d6')
+    await r.evaluate()
     expect(r.total).toBe(1)
   })
 
-  it('can be changed from test to test', async () => {
+  it('can be changed from test to test', () => {
     mockRoll(10)
-    expect(await roll('1d6')).toBe(10)
+    expect(roll('1d6')).toBe(10)
   })
 })
 ```
