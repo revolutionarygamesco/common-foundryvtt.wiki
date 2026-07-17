@@ -21,7 +21,7 @@ This library provides Typescript types for Foundry VTT (verified as of v14), whi
 If you import any methods from this library, it will add all of the types to your global namespace (under `foundry.`, e.g., `foundry.documents.JournalEntry`). If you just want the types but don’t have any use for any other methods, you can include them by adding this to any file in your project:
 
 ```typescript
-import '@revolutionarygamesco/common-foundryvtt
+import '@revolutionarygamesco/common-foundryvtt'
 ```
 
 ## Methods
