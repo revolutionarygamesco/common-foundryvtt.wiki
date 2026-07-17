@@ -6,16 +6,16 @@
 Options concerning the roll table you’d like to mock.
 
 ##### `options.uuid: string`
-The UUID of the roll table you’d like the mock to return (should begin with `RollTable.`).
+The UUID of the roll table you’d like the mock to return (a real roll table in Foundry will always begin with `RollTable.`).
 
 ##### `options.name: string`
 The name of the roll table you’d like the mock to return.
 
 ##### `options.roll: number`
-The `total` for the `roll` property that you’d like the mock to return when you call `mock.draw`.
+The `total` for the `roll` property that you’d like the mock to return when you call `.draw`.
 
 ##### `options.results: foundry.documents.TableResult[]`
-The results that you would like the mock to return when you call `mock.draw`. As full Foundry [Documents](https://foundryvtt.com/api/classes/foundry.abstract.Document.html), a full [TableResult](https://foundryvtt.com/api/classes/foundry.documents.TableResult.html) object would be impractical to write out. We recommend sticking to those elements that your code actually uses, as in the example below.
+The results that you would like the mock to return when you call `.draw`. As full Foundry [Documents](https://foundryvtt.com/api/classes/foundry.abstract.Document.html), a full [TableResult](https://foundryvtt.com/api/classes/foundry.documents.TableResult.html) object would be impractical to write out. We recommend sticking to those elements that your code actually uses, as in the example below.
 
 ### Examples
 
@@ -29,11 +29,13 @@ describe('drawName', () => {
     vi.unstubAllGlobals()
   })
 
+  const uuid = 'RollTable.1111111111111111'
+  const roll = 10
   const name = 'Name'
   const description = 'Description'
 
   it('draws the name from the first table result', async () => {
-    mockTable({ uuid: 'table', roll: 1, results: [{ name, description } as foundry.documents.TableResult] })
+    mockTable({ uuid, roll, results: [{ name, description } as foundry.documents.TableResult] })
     const actual = await drawName('table')
     expect(actual).toBe(name)
   })
