@@ -5,6 +5,8 @@
 #### `total: number`
 The number that you would like the mocked `Roll.total` to return.
 
+_Default:_ `1`
+
 ### Examples
 
 ```typescript
