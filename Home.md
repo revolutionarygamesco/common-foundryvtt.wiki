@@ -28,10 +28,10 @@ import '@revolutionarygamesco/common-foundryvtt
 
 ### Methods
 
+* [generateApplicationPosition](./generateApplicationPosition)
 * [getDroppedDocument](./getDroppedDocument)
 * [generateID](./generateID)
 * [getID](./getID)
-* [getPanelDimensions](./getPanelDimensions)
 * [makeLink](./makeLink)
 
 ### Wrappers
