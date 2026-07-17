@@ -12,7 +12,7 @@ A Promise that resolves with an object from the draw.
 #### `roll: foundry.dice.Roll`
 The roll made on the table.
 
-#### `results: foundry.documents.TableResult[]
+#### `results: foundry.documents.TableResult[]`
 An array of the results returned.
 
 ### Examples
