@@ -16,7 +16,7 @@ describe('getDroppedDocument', () => {
     vi.unstubAllGlobals()
   })
 
-  it('gets the UUID', async () => {
+  it('gets the UUID', () => {
     const uuid = 'Actor.1111111111111111'
     mockDragData({ uuid })
     const data = foundry.applications.ux.TextEditor.getDragEventData(event) as { uuid?: string }
