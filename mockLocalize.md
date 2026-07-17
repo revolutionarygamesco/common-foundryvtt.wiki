@@ -22,7 +22,7 @@ describe('Localization', () => {
     vi.unstubAllGlobals()
   })
 
-  it('localizes the string', async () => {
+  it('localizes the string', () => {
     expect(game.i18n.localize('TestModule.examples.mockLocalize')).toBe('This is just an example')
   })
 })
