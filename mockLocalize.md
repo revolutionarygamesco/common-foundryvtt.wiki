@@ -2,8 +2,8 @@
 
 ### Parameters
 
-#### `translations: Record<string, string>`
-The dictionary of localizations that you would like the mock to use.
+#### `translations?: Record<string, string>`
+The dictionary of localizations that you would like the mock to use. Any key not in the dictionary returns itself. If you don’t provide a dictionary, then _no_ key can be found in it, so _every_ key returns itself.
 
 ### Examples
 
