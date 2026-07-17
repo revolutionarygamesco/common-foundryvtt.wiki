@@ -1,0 +1,41 @@
+**mockTable** mocks Foundry’s [RollTable class](https://foundryvtt.com/api/classes/foundry.documents.RollTable.html) so that you can test code that uses it.
+
+### Parameters
+
+#### `options?: Partial<MockTableOptions>`
+Options concerning the roll table you’d like to mock.
+
+##### `options.uuid: string`
+The UUID of the roll table you’d like the mock to return (should begin with `RollTable.`).
+
+##### `options.name: string`
+The name of the roll table you’d like the mock to return.
+
+##### `options.roll: number`
+The `total` for the `roll` property that you’d like the mock to return when you call `mock.draw`.
+
+##### `options.results: foundry.documents.TableResult[]`
+The results that you would like the mock to return when you call `mock.draw`. As full Foundry [Documents](https://foundryvtt.com/api/classes/foundry.abstract.Document.html), a full [TableResult](https://foundryvtt.com/api/classes/foundry.documents.TableResult.html) object would be impractical to write out. We recommend sticking to those elements that your code actually uses, as in the example below.
+
+### Examples
+
+```typescript
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { mockTable } from '@revolutionarygamesco/common-foundryvtt/mocks'
+import { drawName } from '@revolutionarygamesco/common-foundryvtt'
+
+describe('drawName', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals()
+  })
+
+  const name = 'Name'
+  const description = 'Description'
+
+  it('draws the name from the first table result', async () => {
+    mockTable({ uuid: 'table', roll, results: [{ name, description } as foundry.documents.TableResult] })
+    const actual = await drawName('table')
+    expect(actual).toBe(name)
+  })
+})
+```
