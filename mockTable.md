@@ -33,7 +33,7 @@ describe('drawName', () => {
   const description = 'Description'
 
   it('draws the name from the first table result', async () => {
-    mockTable({ uuid: 'table', roll, results: [{ name, description } as foundry.documents.TableResult] })
+    mockTable({ uuid: 'table', roll: 1, results: [{ name, description } as foundry.documents.TableResult] })
     const actual = await drawName('table')
     expect(actual).toBe(name)
   })
