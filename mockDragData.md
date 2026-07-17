@@ -2,7 +2,7 @@
 
 ### Parameters
 
-#### `[documents?: Record<string, foundry.abstract.Document>`](data: { type?: string; uuid?: string })`
+#### `data: { type?: string; uuid?: string }`
 The data that you would like the mock to return.
 
 ### Examples
@@ -19,7 +19,7 @@ describe('getDroppedDocument', () => {
   it('gets the UUID', () => {
     const uuid = 'Actor.1111111111111111'
     mockDragData({ uuid })
-    const data = foundry.applications.ux.TextEditor.getDragEventData(event) as { uuid?: string }
+    const data = foundry.applications.ux.TextEditor.getDragEventData(new DragEvent('drop')) as { uuid?: string }
     expect(data.uuid).toBe(uuid)
   })
 })
