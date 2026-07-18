@@ -1,4 +1,4 @@
-**mockTable** mocks Foundry’s [RollTable class](https://foundryvtt.com/api/classes/foundry.documents.RollTable.html) so that you can test code that uses it.
+**mockTables** mocks Foundry’s [RollTable class](https://foundryvtt.com/api/classes/foundry.documents.RollTable.html) so that you can test code that uses it.
 
 ### Parameters
 
@@ -37,22 +37,29 @@ _Default:_
 ### Examples
 
 ```typescript
-import { afterEach, describe, expect, it, vi } from 'vitest'
-import { mockTable } from '@revolutionarygamesco/common-foundryvtt/mocks'
+import { beforeEach, afterEach, describe, expect, it, vi } from 'vitest'
+import { mockTables } from '@revolutionarygamesco/common-foundryvtt/mocks'
 import { drawName } from '@revolutionarygamesco/common-foundryvtt'
 
 describe('drawName', () => {
-  afterEach(() => {
-    vi.unstubAllGlobals()
-  })
-
   const uuid = 'RollTable.1111111111111111'
   const roll = 10
   const name = 'Name'
   const description = 'Description'
 
+  beforeEach(() => {
+    mockTables({
+      [uuid]: { uuid, name, roll, results: [{ name, description } as foundry.documents.TableResult] }
+    })
+  })
+
+  afterEach(() => {
+    vi.unstubAllGlobals()
+  })
+
+  
+
   it('draws the name from the first table result', async () => {
-    mockTable({ [uuid]: { uuid, roll, results: [{ name, description } as foundry.documents.TableResult] } })
     const actual = await drawName('table')
     expect(actual).toBe(name)
   })
