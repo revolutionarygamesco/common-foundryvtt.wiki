@@ -47,4 +47,4 @@ import '@revolutionarygamesco/common-foundryvtt'
 * [mockFromUuid](./mockFromUuid)
 * [mockLocalize](./mockLocalize)
 * [mockRoll](./mockRoll)
-* [mockTable](./mockTable)
+* [mockTables](./mockTables)
