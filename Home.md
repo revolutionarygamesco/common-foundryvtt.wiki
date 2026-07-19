@@ -36,6 +36,7 @@ import '@revolutionarygamesco/common-foundryvtt'
 
 ### Wrappers
 
+* [check](./check)
 * [drawDescription](./drawDescription)
 * [drawGuarded](./drawGuarded)
 * [drawName](./drawName)
