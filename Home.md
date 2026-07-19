@@ -40,6 +40,7 @@ import '@revolutionarygamesco/common-foundryvtt'
 * [drawName](./drawName)
 * [roll](./roll)
 * [rollTable](./rollTable)
+* [scopeLocalizer](./scopeLocalizer)
 
 ### Mocks
 
