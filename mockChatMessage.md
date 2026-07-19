@@ -1,10 +1,10 @@
-**mockChat** mocks Foundry’s [ChatMessage.create](https://foundryvtt.com/api/classes/foundry.documents.ChatMessage.html#create) method so that you can test code that uses it.
+**mockChatMessage** mocks Foundry’s [ChatMessage.create](https://foundryvtt.com/api/classes/foundry.documents.ChatMessage.html#create) method so that you can test code that uses it.
 
 ### Examples
 
 ```typescript
 import { beforeEach, afterEach, describe, expect, it, vi } from 'vitest'
-import { mockChat } from '@revolutionarygamesco/common-foundryvtt/mocks'
+import { mockChatMessage } from '@revolutionarygamesco/common-foundryvtt/mocks'
 import { whisper } from '@revolutionarygamesco/common-foundryvtt'
 
 const payload = (create: Mock) => create.mock.calls[0]![0]
