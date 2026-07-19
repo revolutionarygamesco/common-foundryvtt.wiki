@@ -55,6 +55,7 @@ export default defineConfig({
 * [drawDescription](./drawDescription)
 * [drawGuarded](./drawGuarded)
 * [drawName](./drawName)
+* [drawStr](./drawStr)
 * [registerAPI](./registerAPI)
 * [roll](./roll)
 * [rollTable](./rollTable)
