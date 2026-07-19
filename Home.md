@@ -29,7 +29,6 @@ import '@revolutionarygamesco/common-foundryvtt'
 This library ships mocks for [Vitest](https://vitest.dev/) that cover some of Foundry’s methods and objects (including `game` and `foundry`). Add it to your `vitest.config.ts` like so:
 
 ```typescript
-// vitest.config.ts
 import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
