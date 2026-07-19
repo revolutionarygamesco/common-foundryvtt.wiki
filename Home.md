@@ -1,6 +1,6 @@
 ## Getting Started
 
-To install the Revolutionary Games Common Foundry VTT Library Library in your project, run:
+To install the Revolutionary Games Common Foundry VTT Library in your project, run:
 
 ```console
 npm install @revolutionarygamesco/common-foundryvtt --save
