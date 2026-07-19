@@ -63,7 +63,7 @@ export default defineConfig({
 
 ### Mocks
 
-* [mockChat](./mockChat)
+* [mockChatMessage](./mockChatMessage)
 * [mockDragData](./mockDragData)
 * [mockFromUuid](./mockFromUuid)
 * [mockLocalize](./mockLocalize)
