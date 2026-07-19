@@ -37,15 +37,20 @@ import '@revolutionarygamesco/common-foundryvtt'
 ### Wrappers
 
 * [drawDescription](./drawDescription)
+* [drawGuarded](./drawGuarded)
 * [drawName](./drawName)
+* [registerAPI](./registerAPI)
 * [roll](./roll)
 * [rollTable](./rollTable)
 * [scopeLocalizer](./scopeLocalizer)
+* [whisper](./whisper)
 
 ### Mocks
 
+* [mockChat](./mockChat)
 * [mockDragData](./mockDragData)
 * [mockFromUuid](./mockFromUuid)
 * [mockLocalize](./mockLocalize)
 * [mockRoll](./mockRoll)
 * [mockTables](./mockTables)
+* [mockUser](./mockUser)
