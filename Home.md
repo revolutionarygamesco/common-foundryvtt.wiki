@@ -47,6 +47,7 @@ export default defineConfig({
 * [getDroppedDocument](./getDroppedDocument)
 * [generateID](./generateID)
 * [getID](./getID)
+* [getPronouns](./getPronouns)
 * [makeLink](./makeLink)
 
 ### Wrappers
