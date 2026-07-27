@@ -43,6 +43,7 @@ export default defineConfig({
 
 ### Methods
 
+* [findFolder](./findFolder)
 * [generateApplicationPosition](./generateApplicationPosition)
 * [getDroppedDocument](./getDroppedDocument)
 * [generateID](./generateID)
@@ -67,6 +68,7 @@ export default defineConfig({
 
 * [mockChatMessage](./mockChatMessage)
 * [mockDragData](./mockDragData)
+* [mockFolders](./mockFolders)
 * [mockFromUuid](./mockFromUuid)
 * [mockLocalize](./mockLocalize)
 * [mockRoll](./mockRoll)
