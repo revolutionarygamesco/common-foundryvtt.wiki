@@ -9,7 +9,7 @@ Each path designates a folder to create, including its preceding hierarchy. So, 
 
 ```typescript
 import { describe, it, expect } from 'vitest'
-import { mockFolders } from '../mocks/index.ts'
+import { mockFolders } from '@revolutionarygamesco/common-foundryvtt/mocks'
 import { findFolder } from './find-folder.ts'
 
 describe('findFolder', () => {
