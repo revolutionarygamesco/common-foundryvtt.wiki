@@ -70,6 +70,7 @@ export default defineConfig({
 * [mockDragData](./mockDragData)
 * [mockFolders](./mockFolders)
 * [mockFromUuid](./mockFromUuid)
+* [mockHooks](./mockHooks)
 * [mockLocalize](./mockLocalize)
 * [mockModules](./mockModules)
 * [mockRoll](./mockRoll)
