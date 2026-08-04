@@ -45,6 +45,7 @@ export default defineConfig({
 
 * [findFolder](./findFolder)
 * [generateApplicationPosition](./generateApplicationPosition)
+* [getClickedDocument](./getClickedDocument)
 * [getDroppedDocument](./getDroppedDocument)
 * [generateID](./generateID)
 * [getID](./getID)
