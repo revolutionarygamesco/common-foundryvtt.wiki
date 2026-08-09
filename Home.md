@@ -50,6 +50,7 @@ export default defineConfig({
 * [generateID](./generateID)
 * [getID](./getID)
 * [getPronouns](./getPronouns)
+* [loadDocument](./loadDocument)
 * [makeLink](./makeLink)
 
 ### Wrappers
