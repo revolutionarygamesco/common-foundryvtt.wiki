@@ -68,11 +68,19 @@ export default defineConfig({
 
 ### Mocks
 
+* [mockActor](./mockActor)
+* [mockActors](./mockActors)
 * [mockChatMessage](./mockChatMessage)
+* [mockCollection](./mockCollection)
+* [mockDocument](./mockDocument)
 * [mockDragData](./mockDragData)
 * [mockFolders](./mockFolders)
 * [mockFromUuid](./mockFromUuid)
 * [mockHooks](./mockHooks)
+* [mockItem](./mockItem)
+* [mockItems](./mockItems)
+* [mockJournal](./mockJournal)
+* [mockJournalEntry](./mockJournalEntry)
 * [mockLocalize](./mockLocalize)
 * [mockModules](./mockModules)
 * [mockRoll](./mockRoll)
