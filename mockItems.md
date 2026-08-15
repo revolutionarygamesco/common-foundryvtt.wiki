@@ -1,4 +1,4 @@
-**mockItems** is a mock for a [Collection](https://foundryvtt.com/api/classes/foundry.utils.Collection.html) of items (like `game.itemss`). The mock is rather bare, really only covering `get`.
+**mockItems** is a mock for a [Collection](https://foundryvtt.com/api/classes/foundry.utils.Collection.html) of items (like `game.items`). The mock is rather bare, really only covering `get`.
 
 ### Examples
 
