@@ -66,6 +66,11 @@ export default defineConfig({
 * [scopeLocalizer](./scopeLocalizer)
 * [whisper](./whisper)
 
+
+### Mixins
+
+* [TabbedSheetMixin](./TabbedSheetMixin)
+
 ### Mocks
 
 * [mockActor](./mockActor)
