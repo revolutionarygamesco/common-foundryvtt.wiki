@@ -3,7 +3,8 @@
 ### Example
 
 ```typescript
-import { TabbedActorSheet, type SheetTab } from '@revolutionarygamesco/common-foundryvtt'
+import { TabbedActorSheet } from '@revolutionarygamesco/common-foundryvtt'
+import exampleTab from './tabs/example.ts'
 
 const MODULE_ID = 'example'
 
@@ -11,17 +12,8 @@ interface ExampleData {
   description: string
 }
 
-const text: SheetTab<ExampleSheet> = {
-  id: 'text',
-  icon: 'fa-regular fa-file-lines,
-  templates: { default: `modules/${MODULE_ID}/templates/text.hbs` },
-  async prepareContext (sheet, context) {
-    context.text = sheet.system.description
-  }
-}
-
 export class ExampleSheet extends TabbedActorSheet<ExampleData> {
-  static override tabs: readonly SheetTab<ExampleSheet>[] = [text]
+  static override tabs: readonly SheetTab<ExampleSheet>[] = [exampleTab]
   static override tabLabelPrefix = `${MODULE_ID}.tabs`
 
   static PARTS = {
