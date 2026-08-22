@@ -41,7 +41,12 @@ export default defineConfig({
 
 ## Methods
 
-### Methods
+### Application classes
+
+* [TabbedActorSheet](./TabbedActorSheet)
+* [TabbedItemSheet](./TabbedItemSheet)
+
+### Utility methods
 
 * [findFolder](./findFolder)
 * [generateApplicationPosition](./generateApplicationPosition)
