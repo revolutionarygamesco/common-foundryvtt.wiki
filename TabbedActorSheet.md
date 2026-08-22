@@ -23,7 +23,7 @@ export class ExampleSheet extends TabbedActorSheet<ExampleData> {
 
 Hooks.once('init', () => {
   foundry.applications.apps.DocumentSheetConfig.registerSheet(
-    Actor, MODULE_ID, ExampleSheet, { types: ['example'], makeDefault: true }
+    foundry.documents.Actor, MODULE_ID, ExampleSheet, { types: ['example'], makeDefault: true }
   )
 })
 ```
