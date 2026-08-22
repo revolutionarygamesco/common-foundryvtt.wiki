@@ -2,7 +2,7 @@
 
 ### Example
 
-```
+```typescript
 import { TabbedActorSheet, type SheetTab } from '@revolutionarygamesco/common-foundryvtt'
 
 const MODULE_ID = 'example'
