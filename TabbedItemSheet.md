@@ -3,7 +3,7 @@
 ### Example
 
 ```typescript
-import { TabbedItemSheet } from '@revolutionarygamesco/common-foundryvtt'
+import { TabbedItemSheet } from '@revolutionarygamesco/common-foundryvtt/app'
 import exampleTab from './tabs/example.ts'
 
 const MODULE_ID = 'example'
